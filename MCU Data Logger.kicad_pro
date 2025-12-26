@@ -422,7 +422,12 @@
     "subpart_first_id": 65,
     "subpart_id_separator": 0
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "9792f3c3-7bda-4f4a-994d-8911528101b7",
+      "Root"
+    ]
+  ],
   "text_variables": {
     "Project_name": "MCU Datalogger with memory and clock"
   }
