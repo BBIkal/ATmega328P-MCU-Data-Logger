@@ -2458,7 +2458,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 152.4 43.18 90)
 			(effects
 				(font
@@ -2526,7 +2526,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 246.38 85.0899 0)
 			(effects
 				(font
@@ -2596,7 +2596,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 100.33 57.1499 0)
 			(effects
 				(font
@@ -2729,7 +2729,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 93.98 152.3999 0)
 			(effects
 				(font
@@ -2799,7 +2799,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "4.7K"
 			(at 106.68 152.3999 0)
 			(effects
 				(font
@@ -3437,15 +3437,15 @@
 		(dnp no)
 		(uuid "746b2376-d116-40df-914d-d2fe2c4c412d")
 		(property "Reference" "Y1"
-			(at 36.83 58.42 0)
+			(at 35.56 57.15 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "Crystal"
-			(at 34.29 58.42 0)
+		(property "Value" "32.768 KHz"
+			(at 36.83 60.96 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3477,6 +3477,14 @@
 					(size 1.27 1.27)
 				)
 				(hide yes)
+			)
+		)
+		(property "Purpose" ""
+			(at 29.21 58.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -3513,7 +3521,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 154.94 67.3099 0)
 			(effects
 				(font
@@ -3748,7 +3756,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "16 MHz"
 			(at 172.72 81.2799 90)
 			(effects
 				(font
@@ -3818,7 +3826,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 91.44 57.1499 0)
 			(effects
 				(font
@@ -4021,7 +4029,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "100nF"
 			(at 248.92 51.1809 0)
 			(effects
 				(font
@@ -4090,7 +4098,7 @@
 				)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uF"
 			(at 161.29 29.21 90)
 			(effects
 				(font
@@ -4158,7 +4166,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10K"
 			(at 186.69 104.14 90)
 			(effects
 				(font
@@ -4228,7 +4236,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "22pF"
 			(at 154.94 86.3599 0)
 			(effects
 				(font
@@ -4361,7 +4369,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1uf"
 			(at 115.57 54.6099 0)
 			(effects
 				(font
@@ -4413,8 +4421,8 @@
 		)
 	)
 	(sheet
-		(at 119.38 132.08)
-		(size 49.53 57.15)
+		(at 134.62 119.38)
+		(size 43.18 43.18)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4429,7 +4437,7 @@
 		)
 		(uuid "06e46adb-787b-4f60-8a63-5b20ca180432")
 		(property "Sheetname" "Connectors"
-			(at 119.38 131.3684 0)
+			(at 134.62 118.6684 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4438,7 +4446,7 @@
 			)
 		)
 		(property "Sheetfile" "Connectors.kicad_sch"
-			(at 119.38 189.8146 0)
+			(at 134.62 163.1446 0)
 			(effects
 				(font
 					(size 1.27 1.27)
