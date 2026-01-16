@@ -3885,6 +3885,16 @@
 		(uuid "3f46d682-52d9-4cb2-80cc-8abc3a139405")
 	)
 	(label "VCC"
+		(at 264.16 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40fe4236-3f09-4a7e-81c5-6995d3a864e6")
+	)
+	(label "VCC"
 		(at 170.18 116.84 0)
 		(effects
 			(font
