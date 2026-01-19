@@ -116,9 +116,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "MCU Data Logger Gerbers/")
 		)
 	)
 	(property "Project_name" "MCU Datalogger with memory and clock")
@@ -7410,6 +7410,19 @@
 				(thickness 0.08)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "MCU DATA LOGGER\n-2 Mbit EEPROM\n-RTC\n-I2C, SPI, GPIOs"
+		(at 107.7 86.9 0)
+		(layer "B.SilkS")
+		(uuid "1ae8ea78-062d-4a01-8a4a-dcd69d3066d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom mirror)
 		)
 	)
 	(segment
