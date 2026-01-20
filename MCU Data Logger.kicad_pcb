@@ -142,7 +142,7 @@
 			(mirror no)
 			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "MCU Data Logger Gerbers/")
+			(outputdirectory "4_layer MCU Data Logger Gerbers/")
 		)
 	)
 	(property "Project_name" "MCU Datalogger with memory and clock")
@@ -7449,6 +7449,282 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "No"
+		(at 154.819143 84.314 0)
+		(layer "User.1")
+		(uuid "068cfa91-1012-4dfa-ad22-c8475d891642")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Min hole diameter: "
+		(at 188.976281 76.4 0)
+		(layer "User.1")
+		(uuid "139ba4c2-bdf7-4f52-9c1b-a7fbe4bde4e7")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 213.919138 84.314 0)
+		(layer "User.1")
+		(uuid "271fc765-e7cc-4038-ad91-f7fd4cce0510")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Board overall dimensions: "
+		(at 122.162 72.443 0)
+		(layer "User.1")
+		(uuid "275513c7-7a8a-42c4-9ce0-9538c9cfd296")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Min track/spacing: "
+		(at 122.162 76.4 0)
+		(layer "User.1")
+		(uuid "33465036-5520-43bf-922e-415b33f977f7")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text ""
+		(at 213.919138 72.443 0)
+		(layer "User.1")
+		(uuid "3439b6e9-f564-4ffb-bfd7-87a2ae38270c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "1.6000 mm"
+		(at 213.919138 68.486 0)
+		(layer "User.1")
+		(uuid "3492ce60-7ae2-4b3f-85e0-9a807665957d")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 154.819143 88.271 0)
+		(layer "User.1")
+		(uuid "38226ce9-b18f-4a6b-b720-a49e8a37338f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Edge card connectors: "
+		(at 122.162 88.271 0)
+		(layer "User.1")
+		(uuid "8499af38-48dc-4f30-a557-3ce1abb1373c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "4"
+		(at 154.819143 68.486 0)
+		(layer "User.1")
+		(uuid "882ae63f-705c-4463-adc2-baf5c6910360")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 213.919138 80.357 0)
+		(layer "User.1")
+		(uuid "89b06b26-9b44-4dd9-8322-e68b58dd00a9")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Copper Finish: "
+		(at 122.162 80.357 0)
+		(layer "User.1")
+		(uuid "8ea68ecf-793b-471e-8fc5-943b50ea5369")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "0.2000 mm / 0.0000 mm"
+		(at 154.819143 76.4 0)
+		(layer "User.1")
+		(uuid "9479cc6b-5f8c-43b2-89e3-3f42a03f13cc")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "None"
+		(at 154.819143 80.357 0)
+		(layer "User.1")
+		(uuid "974e7d15-15b6-4260-aad6-01b266491cbb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Castellated pads: "
+		(at 122.162 84.314 0)
+		(layer "User.1")
+		(uuid "a551a7fc-a85f-494b-b318-b7d36454a8d4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "0.3000 mm"
+		(at 213.919138 76.4 0)
+		(layer "User.1")
+		(uuid "a563eaac-16cd-4137-96e3-f4277f1353b3")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Copper Layer Count: "
+		(at 122.162 68.486 0)
+		(layer "User.1")
+		(uuid "c1b06652-a64f-4648-8113-8c0cb42d1015")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Board Thickness: "
+		(at 188.976281 68.486 0)
+		(layer "User.1")
+		(uuid "c4784841-231e-419e-9228-a3a05dd97dd8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "BOARD CHARACTERISTICS"
+		(at 121.412 62.992 0)
+		(layer "User.1")
+		(uuid "d09daac2-fe1c-477f-9afa-e40655a7d283")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Plated Board Edge: "
+		(at 188.976281 84.314 0)
+		(layer "User.1")
+		(uuid "e389f53d-c254-409c-8f82-cb2a69c7711c")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "50.5460 mm x 30.6070 mm"
+		(at 154.819143 72.443 0)
+		(layer "User.1")
+		(uuid "e7c06e79-9be9-42f1-a22b-1ee696717548")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Impedance Control: "
+		(at 188.976281 80.357 0)
+		(layer "User.1")
+		(uuid "ea1f0a55-9322-4276-96fa-db03c2cca511")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text ""
+		(at 188.976281 72.443 0)
+		(layer "User.1")
+		(uuid "edd4aefb-ed0f-418f-8b75-25ff3ebc9ccb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
 	(segment
 		(start 73.802 68.202999)
 		(end 73.424999 68.58)
@@ -12963,6 +13239,22 @@
 				(xy 71.884621 63.7285) (xy 71.884621 64.4805) (xy 69.325229 64.4805) (xy 69.888199 62.814797) (xy 69.928312 62.75759)
 				(xy 69.992986 62.73115) (xy 70.005671 62.7305) (xy 109.096 62.7305)
 			)
+		)
+	)
+	(group "group-boardCharacteristics"
+		(uuid "135dd70b-0214-413c-b8d7-a567921bbb9c")
+		(members "068cfa91-1012-4dfa-ad22-c8475d891642" "139ba4c2-bdf7-4f52-9c1b-a7fbe4bde4e7"
+			"271fc765-e7cc-4038-ad91-f7fd4cce0510" "275513c7-7a8a-42c4-9ce0-9538c9cfd296"
+			"33465036-5520-43bf-922e-415b33f977f7" "3439b6e9-f564-4ffb-bfd7-87a2ae38270c"
+			"3492ce60-7ae2-4b3f-85e0-9a807665957d" "38226ce9-b18f-4a6b-b720-a49e8a37338f"
+			"8499af38-48dc-4f30-a557-3ce1abb1373c" "882ae63f-705c-4463-adc2-baf5c6910360"
+			"89b06b26-9b44-4dd9-8322-e68b58dd00a9" "8ea68ecf-793b-471e-8fc5-943b50ea5369"
+			"9479cc6b-5f8c-43b2-89e3-3f42a03f13cc" "974e7d15-15b6-4260-aad6-01b266491cbb"
+			"a551a7fc-a85f-494b-b318-b7d36454a8d4" "a563eaac-16cd-4137-96e3-f4277f1353b3"
+			"c1b06652-a64f-4648-8113-8c0cb42d1015" "c4784841-231e-419e-9228-a3a05dd97dd8"
+			"d09daac2-fe1c-477f-9afa-e40655a7d283" "e389f53d-c254-409c-8f82-cb2a69c7711c"
+			"e7c06e79-9be9-42f1-a22b-1ee696717548" "ea1f0a55-9322-4276-96fa-db03c2cca511"
+			"edd4aefb-ed0f-418f-8b75-25ff3ebc9ccb"
 		)
 	)
 	(embedded_fonts no)
