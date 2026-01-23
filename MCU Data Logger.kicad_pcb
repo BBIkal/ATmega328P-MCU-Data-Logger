@@ -7427,6 +7427,282 @@
 			(justify left bottom mirror)
 		)
 	)
+	(gr_text "Copper Finish: "
+		(at 121.146 79.341 0)
+		(layer "Dwgs.User")
+		(uuid "0190ad69-2156-4a37-b678-c42fe7e4e04b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text ""
+		(at 187.960281 71.427 0)
+		(layer "Dwgs.User")
+		(uuid "01c23dd4-7044-422c-9c9b-97d061eec169")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "2"
+		(at 153.803143 67.47 0)
+		(layer "Dwgs.User")
+		(uuid "15f50a0e-1caa-42c8-8ae6-b6e2b549677b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "50.5460 mm x 30.6070 mm"
+		(at 153.803143 71.427 0)
+		(layer "Dwgs.User")
+		(uuid "20b4ead4-d1a8-4885-b27d-11500eb259cf")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Board overall dimensions: "
+		(at 121.146 71.427 0)
+		(layer "Dwgs.User")
+		(uuid "218f65f3-95e8-408e-86ea-3ade37a7f012")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 153.803143 83.298 0)
+		(layer "Dwgs.User")
+		(uuid "2fdeddaf-f02c-401a-b790-72e41fb48740")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Plated Board Edge: "
+		(at 187.960281 83.298 0)
+		(layer "Dwgs.User")
+		(uuid "354c7a0c-1278-4d23-b334-599d975f198f")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 212.903138 79.341 0)
+		(layer "Dwgs.User")
+		(uuid "451b1e67-9247-4021-a2ad-8c27443d87d0")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 212.903138 83.298 0)
+		(layer "Dwgs.User")
+		(uuid "4595f2b6-c5ab-4d12-8390-e51ba4cf8f15")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Edge card connectors: "
+		(at 121.146 87.255 0)
+		(layer "Dwgs.User")
+		(uuid "5250ac34-6f23-4c49-9e25-bafe7fc534d8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "1.6000 mm"
+		(at 212.903138 67.47 0)
+		(layer "Dwgs.User")
+		(uuid "54ccd158-d023-42cb-ad2f-23a717b5942a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Impedance Control: "
+		(at 187.960281 79.341 0)
+		(layer "Dwgs.User")
+		(uuid "59f31dc0-fed8-4a8a-b958-138e1daf6cfb")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text ""
+		(at 212.903138 71.427 0)
+		(layer "Dwgs.User")
+		(uuid "770a6e5e-0351-4a91-b3f6-5c06b3ca8e61")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "0.3000 mm"
+		(at 212.903138 75.384 0)
+		(layer "Dwgs.User")
+		(uuid "998247f1-a991-4b12-9d37-6ed1b6d5564e")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Board Thickness: "
+		(at 187.960281 67.47 0)
+		(layer "Dwgs.User")
+		(uuid "99cd509e-68ff-4d4c-88d3-3a305eaa91c4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "BOARD CHARACTERISTICS"
+		(at 120.396 61.976 0)
+		(layer "Dwgs.User")
+		(uuid "bb44071d-edb3-40dd-b816-8b54ba853722")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.4)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Castellated pads: "
+		(at 121.146 83.298 0)
+		(layer "Dwgs.User")
+		(uuid "bd040dfe-0d97-4a25-aafc-e2efa307bdde")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Min track/spacing: "
+		(at 121.146 75.384 0)
+		(layer "Dwgs.User")
+		(uuid "d09f9e83-01a6-4f5b-8f6d-5515286ce569")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Min hole diameter: "
+		(at 187.960281 75.384 0)
+		(layer "Dwgs.User")
+		(uuid "d0aa0d4a-2d7a-4c2b-9581-e59338ca8214")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "Copper Layer Count: "
+		(at 121.146 67.47 0)
+		(layer "Dwgs.User")
+		(uuid "e3f3ce13-f62a-4636-9bda-52eaf65b844d")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "0.2000 mm / 0.0000 mm"
+		(at 153.803143 75.384 0)
+		(layer "Dwgs.User")
+		(uuid "e6daa239-b09b-4797-b009-1a015520091a")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "None"
+		(at 153.803143 79.341 0)
+		(layer "Dwgs.User")
+		(uuid "ec939c48-4dff-48c6-bb35-555025c0fa89")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
+	(gr_text "No"
+		(at 153.803143 87.255 0)
+		(layer "Dwgs.User")
+		(uuid "eeebcb78-86cc-4f93-a5c4-b9e914280e67")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify left top)
+		)
+	)
 	(segment
 		(start 79.7875 73.025)
 		(end 77.275 73.025)
@@ -12322,6 +12598,22 @@
 				(xy 109.744794 73.596493) (xy 109.740051 73.587184) (xy 109.677447 73.501018) (xy 109.653969 73.435215)
 				(xy 109.669794 73.367161) (xy 109.690082 73.340458) (xy 110.170456 72.860084) (xy 110.231777 72.826601)
 			)
+		)
+	)
+	(group "group-boardCharacteristics"
+		(uuid "afab36d8-5fdc-41aa-a700-6dec6e89afc6")
+		(members "0190ad69-2156-4a37-b678-c42fe7e4e04b" "01c23dd4-7044-422c-9c9b-97d061eec169"
+			"15f50a0e-1caa-42c8-8ae6-b6e2b549677b" "20b4ead4-d1a8-4885-b27d-11500eb259cf"
+			"218f65f3-95e8-408e-86ea-3ade37a7f012" "2fdeddaf-f02c-401a-b790-72e41fb48740"
+			"354c7a0c-1278-4d23-b334-599d975f198f" "451b1e67-9247-4021-a2ad-8c27443d87d0"
+			"4595f2b6-c5ab-4d12-8390-e51ba4cf8f15" "5250ac34-6f23-4c49-9e25-bafe7fc534d8"
+			"54ccd158-d023-42cb-ad2f-23a717b5942a" "59f31dc0-fed8-4a8a-b958-138e1daf6cfb"
+			"770a6e5e-0351-4a91-b3f6-5c06b3ca8e61" "998247f1-a991-4b12-9d37-6ed1b6d5564e"
+			"99cd509e-68ff-4d4c-88d3-3a305eaa91c4" "bb44071d-edb3-40dd-b816-8b54ba853722"
+			"bd040dfe-0d97-4a25-aafc-e2efa307bdde" "d09f9e83-01a6-4f5b-8f6d-5515286ce569"
+			"d0aa0d4a-2d7a-4c2b-9581-e59338ca8214" "e3f3ce13-f62a-4636-9bda-52eaf65b844d"
+			"e6daa239-b09b-4797-b009-1a015520091a" "ec939c48-4dff-48c6-bb35-555025c0fa89"
+			"eeebcb78-86cc-4f93-a5c4-b9e914280e67"
 		)
 	)
 	(embedded_fonts no)
