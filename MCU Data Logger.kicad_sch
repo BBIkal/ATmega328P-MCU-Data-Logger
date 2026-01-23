@@ -3506,16 +3506,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 39.37) (xy 243.84 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bfe1b6d5-63a5-4085-a544-cb8a47212f54")
-	)
-	(wire
-		(pts
 			(xy 270.51 62.23) (xy 270.51 100.33)
 		)
 		(stroke
@@ -3804,6 +3794,16 @@
 		)
 		(uuid "1805a44d-528c-4788-8100-3d57e1368358")
 	)
+	(label "SCL"
+		(at 39.37 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f6099d1-7853-44eb-9116-e7f9c4076b98")
+	)
 	(label "VCC"
 		(at 83.82 133.35 0)
 		(effects
@@ -3814,15 +3814,15 @@
 		)
 		(uuid "209a4a50-f695-4e65-a246-50e68583b79a")
 	)
-	(label "SCK"
-		(at 104.14 154.94 180)
+	(label "SCL"
+		(at 182.88 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "29e7bb82-a902-47fc-8c7f-dd75d874b99c")
+		(uuid "27987760-5dea-4195-bf7d-c16391fab11c")
 	)
 	(label "VCC"
 		(at 73.66 138.43 180)
@@ -3875,7 +3875,7 @@
 		(uuid "3ea83146-deac-4def-9fda-823c9a6878ee")
 	)
 	(label "MOSI"
-		(at 182.88 147.32 180)
+		(at 182.88 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3974,6 +3974,16 @@
 		)
 		(uuid "5c4b0a3b-28bf-4f4e-9ef9-bf8b9614b3f6")
 	)
+	(label "SCL"
+		(at 59.69 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c696751-5234-44d2-a04e-0a9e30acd609")
+	)
 	(label "D5"
 		(at 231.14 63.5 0)
 		(effects
@@ -4004,15 +4014,25 @@
 		)
 		(uuid "7f743f8d-5eda-4aaf-b038-741be9fcfda9")
 	)
-	(label "SDA"
-		(at 39.37 57.15 180)
+	(label "SCL"
+		(at 93.98 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91f4a34e-3dd3-45db-a88d-8530d932cfec")
+	)
+	(label "SCK"
+		(at 182.88 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "860559b5-704b-4648-a36d-4da410258ab1")
+		(uuid "9da86f41-aa66-4d3f-a5c5-2e55ee66c125")
 	)
 	(label "TX"
 		(at 182.88 138.43 180)
@@ -4024,17 +4044,7 @@
 		)
 		(uuid "9eaca6d1-c4da-4228-bac9-aee6dd39a8c0")
 	)
-	(label "SCK"
-		(at 93.98 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9ebf16ea-457f-44fe-a50b-79b194cc8ee6")
-	)
-	(label "SCK"
+	(label "SCL"
 		(at 200.66 86.36 180)
 		(effects
 			(font
@@ -4084,16 +4094,6 @@
 		)
 		(uuid "a8599752-c0bf-4735-b191-040201666790")
 	)
-	(label "SCK"
-		(at 59.69 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae082afd-7704-4cad-9e31-8d2522af1b28")
-	)
 	(label "VCC"
 		(at 87.63 38.1 0)
 		(effects
@@ -4105,7 +4105,7 @@
 		(uuid "aeb09805-2507-45c0-a8e5-edbb25aa105e")
 	)
 	(label "RESET"
-		(at 182.88 154.94 180)
+		(at 182.88 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4123,6 +4123,16 @@
 			(justify right bottom)
 		)
 		(uuid "bbf15c32-0a5e-48ad-8394-00d17feecd0e")
+	)
+	(label "SCL"
+		(at 104.14 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bef532ac-68a6-435c-8df3-36b1dd7ebaeb")
 	)
 	(label "RX"
 		(at 231.14 50.8 0)
@@ -4155,7 +4165,7 @@
 		(uuid "cea02f28-b1f3-4394-93f4-64ae7f57c0ab")
 	)
 	(label "MISO"
-		(at 182.88 151.13 180)
+		(at 182.88 153.67 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4173,16 +4183,6 @@
 			(justify left bottom)
 		)
 		(uuid "d513e5fd-a5b5-4451-8478-c3ea505479f6")
-	)
-	(label "SCK"
-		(at 182.88 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d91c0c72-2b3b-438a-a567-42ba785aa442")
 	)
 	(label "D2"
 		(at 219.71 123.19 0)
@@ -4205,7 +4205,7 @@
 		(uuid "dc90b366-60f8-4ef9-a855-b4dc480182b6")
 	)
 	(label "SDA"
-		(at 182.88 132.08 180)
+		(at 182.88 129.54 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5130,72 +5130,6 @@
 			(project "MCU Data Logger"
 				(path "/9792f3c3-7bda-4f4a-994d-8911528101b7"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 243.84 39.37 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "522a7d6c-e7bb-4d17-a7a1-a98ebedd9dde")
-		(property "Reference" "#FLG01"
-			(at 243.84 37.465 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 243.84 34.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 243.84 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 243.84 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 243.84 39.37 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d49e5e5b-98ea-4327-9300-a59e5881e6fd")
-		)
-		(instances
-			(project ""
-				(path "/9792f3c3-7bda-4f4a-994d-8911528101b7"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7285,7 +7219,7 @@
 			)
 		)
 		(pin "MISO" output
-			(at 182.88 151.13 180)
+			(at 182.88 153.67 180)
 			(uuid "bb8323ce-b729-45ca-a172-8a728dcd77bb")
 			(effects
 				(font
@@ -7295,7 +7229,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 182.88 147.32 180)
+			(at 182.88 149.86 180)
 			(uuid "7ed4e8e6-131f-4101-a566-a926cb0e33c8")
 			(effects
 				(font
@@ -7305,7 +7239,7 @@
 			)
 		)
 		(pin "RESET" passive
-			(at 182.88 154.94 180)
+			(at 182.88 157.48 180)
 			(uuid "251fc4ee-8294-4ab6-99d7-4a3fb392ce63")
 			(effects
 				(font
@@ -7324,18 +7258,8 @@
 				(justify left)
 			)
 		)
-		(pin "SCK" passive
-			(at 182.88 134.62 180)
-			(uuid "c37f5379-bcc6-4764-94ff-801b9bc74181")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "SDA" bidirectional
-			(at 182.88 132.08 180)
+			(at 182.88 129.54 180)
 			(uuid "13ea52a7-1145-4cbe-9d4f-0d688e60100c")
 			(effects
 				(font
@@ -7357,6 +7281,26 @@
 		(pin "VCC" passive
 			(at 182.88 116.84 180)
 			(uuid "a99402ea-342c-44af-a049-76756bc2694e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCK" passive
+			(at 182.88 146.05 180)
+			(uuid "ab5a6537-64ea-4b91-84ca-e95c4e798b88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" passive
+			(at 182.88 133.35 180)
+			(uuid "2059d78c-f649-4e85-aaf3-60efa5758ad9")
 			(effects
 				(font
 					(size 1.27 1.27)
