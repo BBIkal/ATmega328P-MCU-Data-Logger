@@ -1,5 +1,8 @@
-#ATmega32P MCU Data Logger
-##Features
+# ATmega328P MCU Data Logger
+
+An ATmega328P-based data logger PCB designed in KiCad 9, featuring both 2-layer and 4-layer layout versions from the same schematic for direct comparison.
+
+## Features
 - ATmega328P microcontroller
 - DS1337S Real-time clock (RTC)
 - EEPROM memory
@@ -9,6 +12,8 @@
 - GPIO breakout
 - Status LED
 - Decoupling network
+- Mounting holes
+
 ## Board Specifications
 | Parameter | Value |
 |---|---|
@@ -17,12 +22,8 @@
 | Min track width | 0.20 mm |
 | Min hole size | 0.30 mm |
 
-[200~## Branch Structure
+## Branch Structure
 | Branch | Description |
 |---|---|
 | `main` | Schematic and project files |
 | `2layer` | 2-layer PCB layout |
-| `4layer` | 4-layer PCB layout |
-
-## Tools Used
-- KiCad 9
